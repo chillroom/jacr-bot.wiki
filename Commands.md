@@ -19,6 +19,7 @@ Checks a certain song for information.
 * `!check ..text..`
    Uses trigrams to find a song with the title similar to the text you provide. [Implementation details](https://www.postgresql.org/docs/9.0/static/pgtrgm.html).
 
+
 ## !cookie
 
 `!cookie @user`
@@ -43,9 +44,9 @@ Available types are: 'redneck', 'jive', 'cockney', 'fudd', 'bork', 'moron', 'pig
 
 Event management system.
 
-** To stop the event, do `!event stop`
-** To get the status, do `!event status`
-** To start an event, you can either do `!event start`, or `!event start @user`.
+* To stop the event, do `!event stop`
+* To get the status, do `!event status`
+* To start an event, you can either do `!event start`, or `!event start @user`.
 
 Starting an event prints out a couple of helpful messages to the chat.  It will also lock the queue and, when you provide a user, remove everyone except that user from the queue.
 
@@ -75,10 +76,10 @@ Doing `!karma set @user 5` will set the karma of the user to `5`. If you provide
 
 ## !motd
 
-** `!motd enable` and `!motd disable` will enable/disable the notices from being printed
-** `!motd status` will provide MOTD status information (enabled, interval, next message, last announce time)
-** `!motd list` will direct you to [this URL](https://api.just-a-chill-room.net/motd/list?mode=pretty).
-** `!motd reload` will reload all the data from the database. Useful if you have changed data online.
+* `!motd enable` and `!motd disable` will enable/disable the notices from being printed
+* `!motd status` will provide MOTD status information (enabled, interval, next message, last announce time)
+* `!motd list` will direct you to [this URL](https://api.just-a-chill-room.net/motd/list?mode=pretty).
+* `!motd reload` will reload all the data from the database. Useful if you have changed data online.
 
 ## !move
 
@@ -94,15 +95,15 @@ pong!
 
 ## !raffle
 
-** `!raffle enable` and `!raffle disable` will enable/disable the raffle from automatically running
-** `!raffle start` and !raffle stop` will start/stop the raffle, regardless of other restrictions (such as the minimum users restriction)
-** `!raffle status` will print out the status of the raffle system.
+* `!raffle enable` and `!raffle disable` will enable/disable the raffle from automatically running
+* `!raffle start` and !raffle stop` will start/stop the raffle, regardless of other restrictions (such as the minimum users restriction)
+* `!raffle status` will print out the status of the raffle system.
 
 ## !reload
 
 Allows you to reload certain parts of the bot.
 
-** `!reload responses` reloads all responses from the database.
+* `!reload responses` reloads all responses from the database.
 
 ## !responses
 
@@ -138,15 +139,15 @@ If you do not provide a reason, it simply skips the song.
 
 Reasons:
 
-** `unpop`, `shit`
-** `op`: lockskips, autoskips. This clashes with the auto-op detector, use with caution.
-** `length`, `len`
-** `history`, `hist`: lockskips
-** `nsfw`: autoskips
-** `theme`: autoskips
-** `forbidden`: autoskips
-** `unavailable`, `unav`, `unv`, `na`: lockskips, autoskips
-** `troll`: marks the song as forbidden, and bans the user 
+* `unpop`, `shit`
+* `op`: lockskips, autoskips. This clashes with the auto-op detector, use with caution.
+* `length`, `len`
+* `history`, `hist`: lockskips
+* `nsfw`: autoskips
+* `theme`: autoskips
+* `forbidden`: autoskips
+* `unavailable`, `unav`, `unv`, `na`: lockskips, autoskips
+* `troll`: marks the song as forbidden, and bans the user 
 
 ## !taco
 
