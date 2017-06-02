@@ -17,10 +17,9 @@ Checks a certain song for information.
 * `!check type:fkid`
    This lets you search for a unique song directly by their **type** (`soundcloud`, `youtube`) and **fkid** (unique number for soundcloud, the bit in the url for YouTube)
 * `!check ..text..`
-   Uses trigrams to find a song with the title similar to the text you provide. [Implementation details](https://www.postgresql.org/docs/9.0/static/pgtrgm.html).
+   Uses trigrams to find a song with the title similar to the text you provide. Implementation details can be [found here](https://www.postgresql.org/docs/9.0/static/pgtrgm.html).
 
-
-## !cookie
+## !cookie
 
 `!cookie @user`
 
@@ -40,7 +39,7 @@ Uses rinkworks.com to convert a message to a certain dialect.
 
 Available types are: 'redneck', 'jive', 'cockney', 'fudd', 'bork', 'moron', 'piglatin', 'hckr', 'censor'
 
-## !event
+## !event
 
 Event management system.
 
@@ -171,4 +170,4 @@ You can check the time of any town, city anywhere in the world. For example, `!t
 
 `!whois @user`
 
-Provides information about a certain user.
+Provides information about a certain user. Currently only provides their karma, and user ID.
