@@ -156,7 +156,7 @@ Gives the user... a taco.
 
 ## !tell
 
-**This feature has been disabled, and will be enabled when it has been rewritten.** _Contact @qaisjp if you use and miss this feature._
+**This feature has been disabled, and will be enabled when it has been rewritten.** _Contact [@qaisjp](https://github.com/qaisjp) if you use and miss this feature._
 
 `!tell @user <message here>` will tell the provided user your message when they next speak. Useful if someone is currently AFK.
 
