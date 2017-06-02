@@ -12,6 +12,8 @@ Removes the role of, and bans, the provided user. The time is optional, and defa
 
 ## !check
 
+Checks a certain song for information.
+
 * `!check type:fkid`
    This lets you search for a unique song directly by their **type** (`soundcloud`, `youtube`) and **fkid** (unique number for soundcloud, the bit in the url for YouTube)
 * `!check ..text..`
