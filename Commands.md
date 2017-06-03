@@ -63,7 +63,7 @@ Hangman game. Use `!guess word` or `!guess letter` to guess the obvious.
 
 Provides the URL of the song currently being played.
 
-## !karma
+## !karma
 
 Karma is rewarded for new plays and well-received plays. Use `!karma @user` to find the karma of a friend, or omit the username to find your own karma.
 
