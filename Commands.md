@@ -148,6 +148,10 @@ Reasons:
 * `unavailable`, `unav`, `unv`, `na`: lockskips, autoskips
 * `troll`: marks the song as forbidden, and bans the user 
 
+## !status
+
+`!status` shows the status of the queuelock, raffle, motd, and event.
+
 ## !taco
 
 `!taco @user`
