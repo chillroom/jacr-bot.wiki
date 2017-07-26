@@ -106,11 +106,12 @@ Allows you to reload certain parts of the bot.
 
 ## !responses
 
-**This feature has been disabled, and will remain disabled until someone comes up with a command-friendly way of creating responses.** _This will be editable from within the admin panel._
-
-`!responses (add|del) commandName text...`
-
-This command will delete or add a certain command. `text` is only required, and is mandatory, when adding commands. This is unable to handle aliases, and breaks things when aliases and non aliases overlap.
+- `!responses add commandName text here`
+  Will make `!commandname` say `text here`
+- `!responses del commandName text here`
+  Will remove `text here` from the `commandname`
+- `!responses delall commandName`
+  Will remove the `commandName` command
 
 ## !retag
 
