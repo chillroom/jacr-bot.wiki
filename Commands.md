@@ -112,6 +112,10 @@ Allows you to reload certain parts of the bot.
   Will remove `text here` from the `commandname`
 - `!responses delall commandName`
   Will remove the `commandName` command
+- `!responses link firstCommand secondCommand`
+  If one of the commands exist, it will link the other command to perform the same way as the first.
+  For example, if you have a "!hello" command, and you want "!hi" to say the exact same thing, you can use this
+  command to link them.
 
 ## !retag
 
