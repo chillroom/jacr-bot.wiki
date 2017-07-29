@@ -41,13 +41,15 @@ Available types are: 'redneck', 'jive', 'cockney', 'fudd', 'bork', 'moron', 'pig
 
 ## !event
 
-Event management system. When an event is running, the bot will automatically greet the next DJ,
+Event management system. When an event is running, the bot will automatically welcome the next DJ,
 as well as thank the previous DJ.
 
 * To get the status, do `!event status`
 * To start an event, you can either do `!event start`, or `!event start @user`
 
-  If you provide an `@user`, then the bot will automatically greet the user.
+  Starting an event prints out a couple of helpful messages to the chat.  It will also lock the queue and, when you provide a user, remove everyone except that user from the queue.
+
+  If you provide an `@user`, then the bot will automatically welcome the user.
 * To stop the event, do `!event stop`
 * To mark a song as the last song in the event, run `!event last`
 
@@ -55,10 +57,6 @@ as well as thank the previous DJ.
   last DJ. There is no need to run `!event stop` after the event if this command is run.
 
   You can run this command again to undo this operation.
-
-Starting an event prints out a couple of helpful messages to the chat.  It will also lock the queue and, when you provide a user, remove everyone except that user from the queue.
-
-If you provide a user, it also welcomes the user.
 
 ## !hangman
 
